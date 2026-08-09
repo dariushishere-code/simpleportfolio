@@ -1,3 +1,9 @@
+<img width="1894" height="904" alt="Screenshot 2026-08-09 114836" src="https://github.com/user-attachments/assets/38744c43-226f-4332-9ad7-50ba14b46702" />
+
+
+****<img width="1900" height="892" alt="image" src="https://github.com/user-attachments/assets/7aaca202-4bf8-42c2-bb5e-58023fb92b9c" />
+
+
 <<<<<<< HEAD
 # Alireza Ebrahimi — Portfolio (Next.js + React)
 
