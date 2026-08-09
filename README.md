@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Alireza Ebrahimi — Portfolio (Next.js + React)
 
 A statically-generated Next.js site: fast, SEO-friendly, deployable to
@@ -85,3 +86,7 @@ write, since the pages are statically generated for speed and SEO).
 - The site uses `output: 'export'` in `next.config.js`, so it builds to
   a plain `out/` folder of static HTML/CSS/JS — no serverless functions,
   no Netlify Next.js plugin required.
+=======
+# simpleportfolio
+build with next js + React
+>>>>>>> 798ee6382878e498ab1c0cc8baf0446d385d9d95
